@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Guide Nano Banana 🍌 - Création d'images IA avec Gemini Flash</title>
+    <meta name="description" content="Guide gratuit de prompts pour créer des images incroyables avec Gemini 2.5 Flash (Nano Banana). Des templates prêts à l'emploi.">
+    <!-- Chargement de Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        /* Configuration de la police Inter et couleurs de base */
+        :root {
+            --banana: #FFD700;
+            --orange: #FF8C00;
+            --dark: #1F2937; /* Gray-800 */
+            --light: #F9FAFB; /* Gray-50 */
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--light);
+            color: var(--dark);
+            line-height: 1.6;
+        }
+        /* Style pour la zone du prompt (carte cliquable) */
+        .prompt-card {
+            transition: all 0.2s;
+            cursor: pointer;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.06);
+            border-left: 5px solid var(--banana); /* Couleur d'origine */
+        }
+        .prompt-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -4px rgba(0, 0, 0, 0.1);
+        }
+        /* Style pour le bloc de code PRE */
+        .prompt-code pre {
+            white-space: pre-wrap;
+            word-break: break-all;
+            font-size: 0.85rem;
+            line-height: 1.4;
+        }
+    </style>
+</head>
+<body>
+
+<!-- Header / Hero Section -->
+<header class="bg-gradient-to-br from-yellow-400 to-orange-500 text-white pt-12 pb-24 shadow-xl">
+    <div class="max-w-4xl mx-auto px-4 text-center">
+        <h1 class="text-6xl font-extrabold mb-2 leading-tight">
+            Nano Banana <span class="text-2xl">🍌</span>
+        </h1>
+        <p class="text-2xl font-semibold opacity-95">
+            Le Guide de Prompting Gratuit pour Gemini 2.5 Flash
+        </p>
+        <p class="mt-4 text-lg opacity-85">
+            Créez des images ultra-réalistes et cohérentes en un éclair.
+        </p>
+    </div>
+</header>
+
+<!-- Navigation -->
+<nav class="bg-gray-800 sticky top-0 z-50 shadow-lg">
+    <ul class="max-w-4xl mx-auto flex justify-center flex-wrap gap-4 sm:gap-6 py-3 px-4 text-sm">
+        <li><a href="#intro" class="text-white hover:text-yellow-400 font-medium transition duration-200">Introduction</a></li>
+        <li><a href="#avantages" class="text-white hover:text-yellow-400 font-medium transition duration-200">Avantages IA</a></li>
+        <li><a href="#bonnes-pratiques" class="text-white hover:text-yellow-400 font-medium transition duration-200">Bonnes Pratiques</a></li>
+        <li><a href="#prompts" class="text-white hover:text-yellow-400 font-medium transition duration-200">Templates Pro</a></li>
+    </ul>
+</nav>
+
+<main class="max-w-4xl mx-auto p-4 sm:p-6 lg:p-8">
+
+    <!-- Section: Qu'est-ce que Nano Banana ? -->
+    <section id="intro" class="mb-12 bg-white p-6 rounded-xl shadow-lg">
+        <h2 class="text-3xl font-bold text-orange-500 border-b-4 border-yellow-400 inline-block pb-1 mb-4">
+            Qu'est-ce que Nano Banana ?
+        </h2>
+        <p class="mb-3">Nano Banana est une approche créative fondée sur la <strong>vitesse</strong> et la <strong>clarté</strong> dans la génération d’images à l’aide de l’intelligence artificielle.</p>
+        <p class="mb-3">Elle s’appuie sur <strong>Gemini 2.5 Flash</strong>, le modèle d’IA de Google conçu pour comprendre des instructions complexes et produire des visuels cohérents en un temps très court.</p>
+        <p>L’idée n’est pas simplement de générer des images, mais de rendre la création visuelle <strong>instantanée et intuitive</strong> : une phrase, une idée, et le concept prend forme.</p>
+    </section>
+
+    <!-- Section: Pourquoi l'utiliser ? (Avantages) -->
+    <section id="avantages" class="mb-12">
+        <h2 class="text-3xl font-bold text-orange-500 border-b-4 border-yellow-400 inline-block pb-1 mb-6">
+            Pourquoi utiliser cet outil ?
+        </h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div class="bg-white p-6 rounded-xl shadow-lg border-t-4 border-orange-500">
+                <p class="text-xl font-semibold mb-2">1. Gratuit et accessible à tous</p>
+                <p class="text-gray-600">Fondé sur la technologie Gemini 2.5 Flash, il peut être utilisé librement, sans abonnement ni barrière d’entrée.</p>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-lg border-t-4 border-orange-500">
+                <p class="text-xl font-semibold mb-2">2. Une vitesse fulgurante</p>
+                <p class="text-gray-600">Passez de l'intention à la représentation visuelle avec fluidité et rigueur grâce à la réactivité de l'IA.</p>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-lg md:col-span-2 border-t-4 border-orange-500">
+                <p class="text-xl font-semibold mb-2">3. Des capacités qui dépassent la concurrence</p>
+                <ul class="list-disc list-inside text-gray-700 ml-4 space-y-1">
+                    <li><strong class="text-yellow-600">Cohérence des personnages :</strong> Maintient l'identité d'un personnage à travers plusieurs images.</li>
+                    <li><strong class="text-yellow-600">Édition ciblée :</strong> Modifiez des éléments précis d'une image déjà générée avec de simples mots.</li>
+                    <li><strong class="text-yellow-600">Compréhension multimodale :</strong> Peut analyser une image que vous lui donnez et la modifier en fonction de vos instructions.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section: Bonnes pratiques de Prompting -->
+    <section id="bonnes-pratiques" class="mb-12 bg-white p-6 rounded-xl shadow-lg">
+        <h2 class="text-3xl font-bold text-orange-500 border-b-4 border-yellow-400 inline-block pb-1 mb-4">
+            Étape 2 : Bonnes pratiques pour un prompt efficace
+        </h2>
+        <p class="font-bold mb-3">Structure idéale :</p>
+        <div class="bg-gray-100 p-3 rounded-lg font-mono text-sm mb-4 border border-gray-200">
+            [Sujet], [Action], [Décor], [Style artistique], [Détails supplémentaires]
+        </div>
+        <ul class="list-disc list-inside text-gray-700 ml-4 space-y-2">
+            <li>✅ <strong class="text-green-600">Bon Prompt :</strong> "Un chat noir à poil long, avec des yeux verts lumineux, assis sur une bibliothèque en bois sombre."</li>
+            <li>❌ <strong class="text-red-600">Mauvais Prompt :</strong> "Un chat"</li>
+        </ul>
+    </section>
+
+    <!-- Section: Templates de Prompts -->
+    <section id="prompts" class="mb-12">
+        <h2 class="text-3xl font-bold text-orange-500 border-b-4 border-yellow-400 inline-block pb-1 mb-6">
+            Aperçu des Templates de Prompts (Cliquez pour copier)
+        </h2>
+        <p class="text-lg mb-6">Voici quelques exemples de prompts JSON structurés pour débloquer des créations complexes :</p>
+
+        <!-- PROMPT 1 -->
+        <div class="prompt-card bg-white p-5 rounded-xl mb-4 hover:border-yellow-600" onclick="copyToClipboard(this)">
+            <span class="inline-block bg-yellow-400 text-gray-900 px-3 py-1 rounded-full text-xs font-bold mb-2">Prompt 1 - Hyperréaliste</span>
+            <p class="text-gray-600 text-sm mb-2">Mannequin 3D émergeant d’un écran de smartphone, perspective forcée.</p>
+            <div class="prompt-code bg-gray-900 text-yellow-100 p-3 rounded-lg overflow-x-auto">
+                <pre>{
+  "style": { "type": "Hyperréaliste", "angle_de_vue": "Vue de dessus, perspective à vol d’oiseau", "ambiance": ["surréaliste", "photographique"]},
+  "sujet": { "personnage": { "description": "Une magnifique mannequin de style Instagram", "style_vestimentaire": "mode urbaine haut de gamme" }},
+  "composition": { "scène": "La jeune femme se tient debout sur l’écran d’un smartphone, créant une illusion de perspective très marquée." }
+}</pre>
+            </div>
+            <div class="text-center text-gray-400 italic mt-3 text-sm">Cliquez pour copier le JSON !</div>
+        </div>
+
+        <!-- PROMPT 2 -->
+        <div class="prompt-card bg-white p-5 rounded-xl mb-4 hover:border-yellow-600" onclick="copyToClipboard(this)">
+            <span class="inline-block bg-yellow-400 text-gray-900 px-3 py-1 rounded-full text-xs font-bold mb-2">Prompt 2 - Double Exposure</span>
+            <p class="text-gray-600 text-sm mb-2">Silhouette d’Aragorn fusionnée avec les paysages de la Terre du Milieu (style Midjourney).</p>
+            <div class="prompt-code bg-gray-900 text-yellow-100 p-3 rounded-lg overflow-x-auto">
+                <pre>{
+  "style": { "type": "Double exposure", "inspiration": "Midjourney", "techniques": ["fusion", "mélange", "superposition d’image"]},
+  "artwork": { "title": "Aragorn, fils d’Arathorn", "description": "Composition en double exposition fantastique du silhouette d’Aragorn entremêlée avec les paysages saisissants."}
+}</pre>
+            </div>
+            <div class="text-center text-gray-400 italic mt-3 text-sm">Cliquez pour copier le JSON !</div>
+        </div>
+
+        <!-- PROMPT 3 -->
+        <div class="prompt-card bg-white p-5 rounded-xl mb-4 hover:border-yellow-600" onclick="copyToClipboard(this)">
+            <span class="inline-block bg-yellow-400 text-gray-900 px-3 py-1 rounded-full text-xs font-bold mb-2">Prompt 3 - 3D Chibi Gourmand</span>
+            <p class="text-gray-600 text-sm mb-2">Transformation d'une fraise en barre de glace onctueuse, flottante, en style 3D mignon.</p>
+            <div class="prompt-code bg-gray-900 text-yellow-100 p-3 rounded-lg overflow-x-auto">
+                <pre>{
+  "style": { "type": "3D chibi", "esthétique": ["mignon", "doux", "raffiné"]},
+  "objet": { "élément_original": "🍓 (fraise)", "transformation": "Barre de glace crémeuse", "description": "crème coulant en spirales courbées sur le dessus."}
+}</pre>
+            </div>
+            <div class="text-center text-gray-400 italic mt-3 text-sm">Cliquez pour copier le JSON !</div>
+        </div>
+        
+        <!-- PROMPT 18 -->
+        <div class="prompt-card bg-white p-5 rounded-xl mb-4 hover:border-yellow-600" onclick="copyToClipboard(this)">
+            <span class="inline-block bg-yellow-400 text-gray-900 px-3 py-1 rounded-full text-xs font-bold mb-2">Prompt 18 - Micro-Univers Isométrique</span>
+            <p class="text-gray-600 text-sm mb-2">Poste de travail miniature à l'intérieur d'une touche de clavier mécanique ESC, rendu hyperréaliste.</p>
+            <div class="prompt-code bg-gray-900 text-yellow-100 p-3 rounded-lg overflow-x-auto">
+                <pre>{
+  "prompt": "Un rendu 3D isométrique hyperréaliste montrant une configuration miniature d’ordinateur placée à l’intérieur d’une touche de clavier mécanique...",
+  "style": "hyperréaliste, rendu 3D isométrique, textures photoréalistes",
+  "subject": "micro-univers de poste de travail miniature dans une touche de clavier mécanique ESC",
+  "camera": { "type": "photo simulée de smartphone haut de gamme", "depth_of_field": "faible"}
+}</pre>
+            </div>
+            <div class="text-center text-gray-400 italic mt-3 text-sm">Cliquez pour copier le JSON !</div>
+        </div>
+
+        <div class="text-center mt-10">
+            <a href="https://slender-pufferfish-7b2.notion.site/Guide-de-prompt-pour-cr-er-des-images-avec-Nano-Banana-2a8bbe4d9bd680769dfeea5c375cf1ff" target="_blank" class="inline-block px-8 py-3 bg-orange-500 hover:bg-orange-600 text-white text-xl font-bold rounded-full transition duration-300 shadow-xl transform hover:scale-105">
+                Accéder aux 36 Templates COMPLET
+            </a>
+            <p class="mt-4 text-sm text-gray-500">Guide gratuit pendant 30 jours – Ne manquez pas l'occasion !</p>
+        </div>
+
+    </section>
+
+</main>
+
+<!-- Footer -->
+<footer class="bg-gray-900 text-white py-8 mt-12">
+    <div class="max-w-4xl mx-auto px-4 text-center">
+        <p class="mb-2">Guide Nano Banana © 2025 – par DigiEmpireX3</p>
+        <p class="text-sm text-gray-400">
+            <a href="https://slender-pufferfish-7b2.notion.site" target="_blank" class="text-yellow-400 hover:text-yellow-300 transition">Source Notion</a> |
+            <a href="mailto:ibrahimdiarrassouba840@gmail.com" class="text-yellow-400 hover:text-yellow-300 transition">Contact</a>
+        </p>
+    </div>
+</footer>
+
+<script>
+/**
+ * Fonction pour copier le contenu du bloc de code (PRE) au sein d'une carte cliquable.
+ * @param {HTMLElement} element - La carte de prompt (div.prompt-card).
+ */
+function copyToClipboard(element) {
+    // 1. Trouver le texte à copier (le contenu du bloc <pre>)
+    const pre = element.querySelector('pre');
+    const text = pre.innerText;
+
+    // 2. Copier dans le presse-papiers
+    navigator.clipboard.writeText(text).then(() => {
+        // 3. Feedback visuel: Changer la couleur de la bordure
+        const originalColor = getComputedStyle(element).borderLeftColor;
+        element.style.borderLeft = '5px solid #10B981'; /* Vert Tailwind 500 */
+
+        // 4. Message de confirmation temporaire
+        const originalText = element.querySelector('.text-center').innerText;
+        element.querySelector('.text-center').innerText = 'Copié dans le presse-papiers ! ✅';
+
+        // 5. Rétablir l'état après 1 seconde
+        setTimeout(() => {
+            element.style.borderLeft = `5px solid ${originalColor}`;
+            element.querySelector('.text-center').innerText = originalText;
+        }, 1000);
+    }).catch(err => {
+        console.error('Erreur lors de la copie: ', err);
+        // Afficher un message d'erreur si la copie échoue
+        element.querySelector('.text-center').innerText = 'Échec de la copie. ❌';
+    });
+}
+</script>
+
+</body>
+</html>
